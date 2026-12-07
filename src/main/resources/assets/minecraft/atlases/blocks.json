@@ -1,0 +1,9 @@
+{
+  "sources": [
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/skeleton/skeleton",
+      "sprite": "minecraft:fake_skeleton"
+    }
+  ]
+}

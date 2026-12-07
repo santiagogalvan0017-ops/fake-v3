@@ -1,0 +1,92 @@
+{
+  "block.dripstone_block.break": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "minecraft:block.gilded_blackstone.break",
+        "type": "event"
+      }
+    ]
+  },
+  "block.dripstone_block.step": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "minecraft:block.gilded_blackstone.step",
+        "type": "event"
+      }
+    ]
+  },
+  "block.dripstone_block.place": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "minecraft:block.gilded_blackstone.place",
+        "type": "event"
+      }
+    ]
+  },
+  "block.dripstone_block.hit": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "minecraft:block.gilded_blackstone.hit",
+        "type": "event"
+      }
+    ]
+  },
+  "block.dripstone_block.fall": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "minecraft:block.gilded_blackstone.fall",
+        "type": "event"
+      }
+    ]
+  },
+  "block.copper_grate.break": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "minecraft:block.metal.break",
+        "type": "event"
+      }
+    ]
+  },
+  "block.copper_grate.step": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "minecraft:block.metal.step",
+        "type": "event"
+      }
+    ]
+  },
+  "block.copper_grate.place": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "minecraft:block.metal.place",
+        "type": "event"
+      }
+    ]
+  },
+  "block.copper_grate.hit": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "minecraft:block.metal.hit",
+        "type": "event"
+      }
+    ]
+  },
+  "block.copper_grate.fall": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "minecraft:block.metal.fall",
+        "type": "event"
+      }
+    ]
+  }
+}

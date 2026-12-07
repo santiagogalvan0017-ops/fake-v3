@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "minecraft:block/fake_skeleton_spawner"
+    }
+  }
+}

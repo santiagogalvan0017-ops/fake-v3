@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "donutfake",
+  "version": "${version}",
+  "name": "Donut Fake Items",
+  "description": "Cheap vanilla items that look, sound and price like expensive ones. Pairs with the Donut Fake Items resource pack.",
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["net.donutfake.DonutFakeItems"],
+    "client": ["net.donutfake.DonutFakeItemsClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
