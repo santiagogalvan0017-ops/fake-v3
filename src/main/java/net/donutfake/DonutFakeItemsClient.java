@@ -12,8 +12,6 @@ import net.minecraft.util.Formatting;
 public class DonutFakeItemsClient implements ClientModInitializer {
     @Override
     public void onInitializeClient() {
-        // Price line "$ 648M" under the item. This callback only runs for real tooltips (inventory hover),
-        // never for the item you hold in your hand.
         ItemTooltipCallback.EVENT.register((stack, ctx, type, lines) -> {
             double unit = Prices.unit(stack);
             if (unit < 0) return;
@@ -21,9 +19,8 @@ public class DonutFakeItemsClient implements ClientModInitializer {
                     .append(Text.literal(" " + Prices.format(unit * stack.getCount())).formatted(Formatting.WHITE)));
         });
 
-        // Right-click on the fake spawner opens the fake menu.
         UseBlockCallback.EVENT.register((player, world, hand, hit) -> {
- if (client.world != null && world.getBlockState(hit.getBlockPos()).isOf(Blocks.WAXED_COPPER_GRATE)) {
+            if (world.isClient() && world.getBlockState(hit.getBlockPos()).isOf(Blocks.WAXED_COPPER_GRATE)) {
                 MinecraftClient mc = MinecraftClient.getInstance();
                 mc.setScreen(FakeSpawnerScreen.create(mc));
                 return ActionResult.SUCCESS;
