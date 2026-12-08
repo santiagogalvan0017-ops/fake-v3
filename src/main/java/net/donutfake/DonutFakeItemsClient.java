@@ -23,7 +23,7 @@ public class DonutFakeItemsClient implements ClientModInitializer {
 
         // Right-click on the fake spawner opens the fake menu.
         UseBlockCallback.EVENT.register((player, world, hand, hit) -> {
-            if (world.isClient && world.getBlockState(hit.getBlockPos()).isOf(Blocks.WAXED_COPPER_GRATE)) {
+ if (client.world != null && world.getBlockState(hit.getBlockPos()).isOf(Blocks.WAXED_COPPER_GRATE)) {
                 MinecraftClient mc = MinecraftClient.getInstance();
                 mc.setScreen(FakeSpawnerScreen.create(mc));
                 return ActionResult.SUCCESS;
